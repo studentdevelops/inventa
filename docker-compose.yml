@@ -1,0 +1,19 @@
+services:
+  next:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runner
+    ports:
+      - "3000:3000"
+    environment:
+      - API_URL=http://fastapi:8000
+    depends_on:
+      - fastapi
+
+  fastapi:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"

@@ -1,0 +1,11 @@
+node_modules
+.next
+.venv
+.git
+.gitignore
+.env*
+.vercel
+*.md
+Dockerfile*
+docker-compose*
+wrangler.toml
